@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arron Kenn Garcia | Portfolio</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">AKG.</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <span class="tag">Personal Portfolio</span>
+
+      <h1>
+        Arron Kenn <br>
+        A. Garcia
+      </h1>
+
+      <p>
+        A disciplined and dependable individual with a strong academic
+        foundation, leadership skills, and a passion for technology,
+        innovation, and creative communication.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn">View My Work</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/pfp.jpg" alt="Profile Image">
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+
+    <div class="section-title">
+      <span>About Me</span>
+      <h2>Who I Am</h2>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-text">
+        <p>
+          I am a dedicated and disciplined individual with a strong
+          foundation of academic excellence, consistently recognized
+          as an honor student from Grade 7 through Grade 12 and
+          graduating with High Honors with a 96 average.
+        </p>
+
+        <p>
+          Alongside my academic achievements, I actively served
+          my school community in various meaningful capacities.
+          I worked as an escort during school events, earned the
+          rank of Eagle Scout, and faithfully fulfilled my duties
+          as an altar server.
+        </p>
+
+        <p>
+          I am known for my strong sense of responsibility,
+          adaptability, leadership capabilities, and effective
+          communication skills. I continuously strive for personal
+          and professional growth while maintaining high standards
+          of performance and professionalism in every role I undertake.
+        </p>
+      </div>
+
+      <div class="skills">
+
+        <div class="skill-card">
+          <h3>Leadership</h3>
+          <p>Strong decision-making and teamwork abilities.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Communication</h3>
+          <p>Clear and confident presentation and speaking skills.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Adaptability</h3>
+          <p>Quick learner with flexible problem-solving skills.</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Technical Skills</h3>
+          <p>Knowledge in robotics, sensors, and web development.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+
+    <div class="section-title">
+      <span>Portfolio</span>
+      <h2>Featured Projects</h2>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+
+        <img src="images/project1.jpg" alt="Line Tracing Robot">
+
+        <div class="project-content">
+          <h3>Line Tracing Robot</h3>
+
+          <p>
+            An automated robot engineered to travel along designated
+            black paths using integrated sensor technology for
+            accurate navigation and controlled movement.
+          </p>
+
+          <span>Microprocessor Project</span>
+        </div>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+
+        <img src="images/project2.jpg" alt="Room Security">
+
+        <div class="project-content">
+          <h3>Integrated Room Security & Occupancy Tracker</h3>
+
+          <p>
+            A system designed to determine room occupancy while
+            enhancing classroom security using PIR sensors to
+            detect motion and update room status automatically.
+          </p>
+
+          <span>SAD Project</span>
+        </div>
+
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+
+        <img src="images/project3.jpg" alt="TED Talk">
+
+        <div class="project-content">
+          <h3>TED Talk: Gender and Society</h3>
+
+          <p>
+            A structured presentation focused on storytelling,
+            communication, and audience engagement to effectively
+            discuss meaningful social topics.
+          </p>
+
+          <span>Public Speaking</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements" id="achievements">
+
+    <div class="section-title">
+      <span>Achievements</span>
+      <h2>Recognition & Milestones</h2>
+    </div>
+
+    <div class="achievement-container">
+
+      <div class="achievement-card">
+        <h3>High Honors Graduate</h3>
+        <p>Graduated with High Honors and a 96 average.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Honor Student</h3>
+        <p>Consistent honor student from Grade 7 to Grade 12.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Eagle Scout</h3>
+        <p>Earned the prestigious rank of Eagle Scout.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Leadership & Service</h3>
+        <p>Served as an escort during school events and as an altar server.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div class="section-title">
+    <span>Contact</span>
+    <h2>Get In Touch</h2>
+  </div>
+
+  <div class="contact-container">
+
+    <!-- FORM -->
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+    <!-- CONTACT INFO -->
+    <div class="contact-info">
+
+      <h3>Contact Information</h3>
+
+      <p><strong>Name:</strong> Arron Kenn A. Garcia</p>
+
+      <p><strong>Phone:</strong> 09369122830</p>
+
+      <p><strong>Email:</strong> arrongarcia09@gmail.com</p>
+
+      <p>
+        <strong>Facebook:</strong>
+        <a href="https://www.facebook.com/arronkenn.garcia.5" target="_blank">Visit Facebook</a>
+      </p>
+
+      <p>
+        <strong>Instagram:</strong>
+        <a href="https://www.instagram.com/kenyywappp/?hl=en" target="_blank">Visit Instagram</a>
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
